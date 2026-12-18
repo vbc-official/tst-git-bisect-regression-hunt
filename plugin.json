@@ -1,0 +1,17 @@
+{
+  "name": "tst-git-bisect-regression-hunt",
+  "displayName": "Pinpointing Exact Regression Commits Using Automated Git Bisect (Truy vết commit gây lỗi hồi quy bằng Git Bisect tự động)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-git-bisect-regression-hunt",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Pinpointing Exact Regression Commits Using Automated Git Bisect | Truy vết commit gây lỗi hồi quy bằng Git Bisect tự động - Tìm chính xác commit gây ra lỗi",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-git-bisect-regression-hunt (Truy vết commit gây lỗi hồi quy bằng Git Bisect tự động) to my current task",
+    "Validate inputs and checklist for tst-git-bisect-regression-hunt"
+  ]
+}
